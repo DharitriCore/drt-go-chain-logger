@@ -1,6 +1,6 @@
 # drt-go-chain-logger
 
-Dharitri' logger subsystem written in go
+Dharitri's logger subsystem written in go
 
 ## CLI options
 
